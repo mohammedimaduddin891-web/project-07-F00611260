@@ -1,0 +1,4 @@
+# Pin versions so the image is reproducible. "Latest" is not a version.
+# Re-verify these against PyPI before a production build (they move).
+fastapi==0.116.1
+uvicorn[standard]==0.34.0
